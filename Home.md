@@ -1,2 +1,2 @@
 Welcome to the scholar-fedora-ingest wiki!
- * Instructions
+ * [Instructions](https://github.com/uclibs/scholar-fedora-ingest/wiki/Instructions)
