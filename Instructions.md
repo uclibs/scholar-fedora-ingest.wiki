@@ -8,11 +8,8 @@
 
 - **ssh to production fedora       **
 - **sudo su** – tomcat (become tomcat user- note spaces before and after tomcata)
-  - cd-  /mnt/hydra/staging
-  - (upload is temp)
-  - (data is where things permanantely stored)
-  - (logs, tomcat-logs can get pbig)
-  - (staging- used for bagging)
+  - cd-  /mnt/hydra/staging/tempfiles\
+
 - **sftp**  **useraccount**  **liblunap1.private** - sftp to luna server
 - **cd /mnt/isilon/scholar@uc/woodman/SCHOLAR\_UPLOADS/**
 - **get**  **filename** _(no autocomplete)_
