@@ -37,16 +37,8 @@
 - cd curate\_uc
 - (Enter export PATH to gem)
 - **export PATH=$PATH:srv/apps/.gem/ruby/2.1.0/bin**
-- Bundle exec rake rails console production
-- (find file) GenericFIle.find(&#39;_PID_&#39;)
--  (next steps in rails console to update characterization)
-- **work=find.Video (sufia: PID)**
-- Change file owner from repo manager:
-**file.owner**** =(owner email address)**
-- **file.to\_solr** (inscript now?)
-  - Charaterize:
-- **Sufia.queue.push(CharcterizeJob.new(&#39;sufia.PID&#39;))**
-  -  (background job spawned)
+- Bundle exec rake rails console production, and follow instructions printed from script
+    -(background job spawned)
 - on download, will see blank screen as file is moved to fedora to web server
 - (on luna server to compare with characterization)
   - shasum –a 256 _&#39;filename &#39;
