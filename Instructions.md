@@ -20,7 +20,7 @@
 - **echo "test" > **** dummy file name**
 - **Select dummy file**  **from local**
 - Attach file to work
-- Then to to file show page
+- Then navigate to file show page
 - (As tomcat user)
 - Then to console **, run Glen&#39;s script with parameters on one line**
   - Script Location: Git (scholar-fedora-ingest)
