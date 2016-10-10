@@ -41,12 +41,15 @@
     -confirm file owner email address
     -(background job spawned)
     - on download, will see blank screen as file is moved to fedora to web server
+
+
+
+## Post Completion:
 - (on luna server to compare with characterization)
   - shasum –a 256 _&#39;filename &#39;
 or_
   - _md5_
-
-
-## Notes:
+Confirm Download from scholar.uc.edu
+Update spreadsheet on box with new URL, dates, initials
 \*might have to do something to change file ownership to user, not repo manager
 
