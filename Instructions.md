@@ -49,7 +49,7 @@
   - shasum –a 256 _&#39;filename &#39;
 or_
   - _md5_
-Confirm Download from scholar.uc.edu
-Update spreadsheet on box with new URL, dates, initials
+-Confirm Download from scholar.uc.edu
+-Update spreadsheet on box with new URL, dates, initials
 \*might have to do something to change file ownership to user, not repo manager
 
