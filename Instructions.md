@@ -16,8 +16,7 @@
 - **exit SFTP**
 - (make local file – dummy file- on local computer )
 - **login to Scholar.uc.edu as repo manager**
-- **cd /mnt/hydra/staging/tempfile**
-- Make Dummy file  small, but same name
+- Make Dummy file on local workstation- (small, but same name)
 - **Echo  **** dummy file name**
 - **Select dummy file**  **from local**
 - Attach file to work
