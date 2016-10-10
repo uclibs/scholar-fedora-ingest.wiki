@@ -24,7 +24,7 @@
 - (As tomcat user)
 - Then to console **, run Glen&#39;s script with parameters on one line**
   - Script Location: Git (scholar-fedora-ingest)
-- Move to server: on Git, go to raw , copy- **wget**  _paste in raw script_
+  - If updated version is needed,  Move to server: on Git, go to raw , copy- **wget**  _paste in raw script_
 - _./ingest-file.sh (Change script  to executable (.sh))_
   - (Notes-Glenn&#39;s Script- Parameters)
     - sufia PID, (have sufia in front of it)
