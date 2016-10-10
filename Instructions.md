@@ -17,7 +17,7 @@
 - (make local file – dummy file- on local computer )
 - **login to Scholar.uc.edu as repo manager**
 - Make Dummy file on local workstation- (small, but same name)
-- **Echo  **** dummy file name**
+- **echo "test" > **** dummy file name**
 - **Select dummy file**  **from local**
 - Attach file to work
 - Then to to file show page
