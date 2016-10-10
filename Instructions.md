@@ -38,6 +38,7 @@
 - (Enter export PATH to gem)
 - **export PATH=$PATH:srv/apps/.gem/ruby/2.1.0/bin**
 - Bundle exec rake rails console production, and follow instructions printed from script
+    -confirm file owner email address
     -(background job spawned)
     - on download, will see blank screen as file is moved to fedora to web server
 - (on luna server to compare with characterization)
