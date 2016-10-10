@@ -15,7 +15,7 @@
 - **get**  **filename** _(no autocomplete)_
 - **exit SFTP**
 - (make local file – dummy file- on local computer )
-- **login as repo manager**
+- **login to Scholar.uc.edu as repo manager**
 - **cd /mnt/hydra/staging/tempfile**
 - Make Dummy file  small, but same name
 - **Echo  **** dummy file name**
