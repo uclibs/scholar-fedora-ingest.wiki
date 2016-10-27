@@ -37,7 +37,7 @@
 - Go to production **web** server: change to curate…
 - sudo su -curate
 - cd /srv/apps/curate_uc
-- (enter export PATH to gem)
+- _enter export PATH to gem:_
 - **export PATH=$PATH:srv/apps/.gem/ruby/2.1.0/bin**
 - **bundle exec rails console production**, and follow instructions printed from script
     -confirm file owner email address
