@@ -10,7 +10,7 @@
 - **sudo su** – tomcat (become tomcat user- note spaces before and after tomcata)
   - cd-  /mnt/hydra/staging/tempfiles\
 
-- **sftp**  **useraccount**  **liblunap1.private** - sftp to luna server
+- **sftp**  **useraccount****@liblunap1.private** - sftp to luna server
 - **cd /mnt/isilon/scholar@uc/woodman/SCHOLAR\_UPLOADS/**
 - **get**  **filename** _(no autocomplete)_
 - **exit SFTP**
