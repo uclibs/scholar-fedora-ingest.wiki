@@ -18,7 +18,7 @@
 - Make Dummy file on local workstation- (small, but same name)
 - **echo "test" > **** dummy file name**
 - **Select dummy file**  **from local**
-- Attach file to work
+- Attach dummy file to work
 - Then navigate to file show page
 - (As tomcat user)
 - Then to console **, run Glen&#39;s script with parameters on one line**
