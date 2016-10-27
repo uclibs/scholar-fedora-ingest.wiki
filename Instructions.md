@@ -30,7 +30,7 @@
     - Filename (same as dummy)
     - Mime-type: (for mov files) video/quicktime
     - Fedora: user
-    - Fedora: password)
+    - Fedora: password
 - Enter (deletes file attached and replaces with local file)
 - Should see messages &quot;delete datastream&quot;… &quot;creating new content stream&quot;
 - Go to production **web** server: change to curate…
