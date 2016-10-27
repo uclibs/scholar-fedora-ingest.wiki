@@ -14,7 +14,7 @@
 - **cd /mnt/isilon/scholar@uc/woodman/SCHOLAR\_UPLOADS/**
 - **get**  **filename** _(no autocomplete)_
 - **exit SFTP**
-- **login to Scholar.uc.edu as repo manager**
+- **login to Scholar.uc.edu as repo manager (production)**
 - Make Dummy file on local workstation- (small, but same name)
 - **echo "test" > **** dummy file name**
 - **Select dummy file**  **from local**
