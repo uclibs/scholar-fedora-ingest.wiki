@@ -26,7 +26,7 @@
   - If updated version is needed,  Move to server: on Git, go to raw , copy- **wget**  _paste in raw script_
 - _./ingest-file.sh (Change script  to executable (.sh))_
   - (Notes-Glenn&#39;s Script- Parameters)
-    - sufia filename PID, (have sufia: in front of it)(make sure PID of file, not work)
+    - sufia filename PID, (have sufia: in front of it)(make sure  have entire PID of file, not work)
     - Filename (same as dummy)
     - Mime-type: (for mov files) video/quicktime
     - Fedora: user
