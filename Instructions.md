@@ -26,10 +26,11 @@
   - If updated version is needed,  Move to server: on Git, go to raw , copy- **wget**  _paste in raw script_
 - _./ingest-file.sh (Change script  to executable (.sh))_
   - (Notes-Glenn&#39;s Script- Parameters)
-    - sufia PID, (have sufia in front of it)
+    - sufia filename PID, (have sufia: in front of it)(make sure PID of file, not work)
     - Filename (same as dummy)
     - Mime-type: (for mov files) video/quicktime
-    - Fedora user/password)
+    - Fedora: user
+    - Fedora: password)
 - Enter (deletes file attached and replaces with local file)
 - Should see messages &quot;delete datastream&quot;… &quot;creating new content stream&quot;
 - Go to production **web** server: change to curate…
