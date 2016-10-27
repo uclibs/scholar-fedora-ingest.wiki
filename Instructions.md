@@ -27,7 +27,7 @@
 - _./ingest-file.sh (Change script  to executable (.sh))_
   - (Notes-Glenn&#39;s Script- Parameters)
     - sufia filename PID, (have sufia: in front of it, make sure  have entire PID of file, not work)
-      **- ex: sufia:_PID_
+> ex: sufia:_PID_
     - Filename (same as dummy)
     - Mime-type: (for mov files) video/quicktime
     - Fedora: user
