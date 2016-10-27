@@ -43,6 +43,7 @@
     -confirm file owner email address
     -(background job spawned)
     - on download, will see blank screen as file is moved to fedora to web server
+    - console should show new datastream...
 
 
 
