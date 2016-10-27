@@ -34,8 +34,9 @@
 - Enter (deletes file attached and replaces with local file)
 - Should see messages &quot;delete datastream&quot;… &quot;creating new content stream&quot;
 - Go to production **web** server: change to curate…
-- cd curate\_uc
-- (Enter export PATH to gem)
+- sudo su -curate
+- cd /srv/apps/curate_uc
+- (enter export PATH to gem)
 - **export PATH=$PATH:srv/apps/.gem/ruby/2.1.0/bin**
 - Bundle exec rake rails console production, and follow instructions printed from script
     -confirm file owner email address
